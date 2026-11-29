@@ -62,8 +62,8 @@
 
 | Status | Repository                                                                                               | รายละเอียด                                                                                                                        |
 | ------ | -------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| 🟢     | [0.Grid Code 2569 For Solar PV ...](https://github.com/itipunsnk-max/PEA-Grid-Code-2569_V.1)    | Grid Code 2569 (10-9-69)
-| 🟢     | [1.Guidline_Solar_rooftop_thailand](https://github.com/itipunsnk-max/Guidline_Solar_rooftop_thailand)    | แนวทางการตรวจรับ / ติดตั้ง Solar Rooftop ในประเทศไทย                                                                              |
+| ⭐     | [0.Grid Code 2569 For Solar PV ...](https://github.com/itipunsnk-max/PEA-Grid-Code-2569_V.1)    | Grid Code 2569 (10-9-69)
+| ⭐     | [1.Guidline_Solar_rooftop_thailand](https://github.com/itipunsnk-max/Guidline_Solar_rooftop_thailand)    | แนวทางการตรวจรับ / ติดตั้ง Solar Rooftop ในประเทศไทย                                                                              |
 | 🟢     | [6.Design_PV_Layout_Solar-Rooftop](https://github.com/itipunsnk-max/Design_PV_Layout_Solar-Rooftop) 🔐   | การออกแบบ PV Layout บนหลังคา                                                                                                      |
 | 🟡     | [7.Solar-CABLE-Wiring-Raceway-V.1](https://github.com/itipunsnk-max/Solar-CABLE-Wiring-Raceway-V.1) 🔐   | Cable sizing, Voltage Drop, Raceway / Wireway                                                                                     |
 | 🔴     | [8.Electrical_Standard_EIT-2564V.2](https://github.com/itipunsnk-max/Electrical_Standard_EIT-2564V.2) 🔐 | มาตรฐานงานไฟฟ้า EIT 2564                                                                                                          |
