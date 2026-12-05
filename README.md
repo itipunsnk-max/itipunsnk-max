@@ -38,8 +38,8 @@
 | ------ | ----------------------------------------------------------------------------------------------------------- | --------------------------------------------- | -------------------------------------------------------------- |
 | 🟢 Fork     | [skills---Update-Skills](https://github.com/itipunsnk-max/skills---Update-Skills) |  —         | —           |—  |
 | 🟢     | [agent-browser-th-guide](https://github.com/itipunsnk-max/agent-browser-th-guide) |  —         | —           |—  |
-| ⭐     | [0.Grid Code 2569 For Solar PV ...](https://github.com/itipunsnk-max/PEA-Grid-Code-2569_V.1)    | Grid Code & Rule Solar 2569+ | —           |—  |
-| ⭐     | [**Solar Rooftop Guideline Thailand**](https://github.com/itipunsnk-max/Guidline_Solar_rooftop_thailand)    |  แนวทางการติดตั้ง Solar Rooftop         | — |
+| ⭐⭐    | [0.Grid Code 2569 For Solar PV ...](https://github.com/itipunsnk-max/PEA-Grid-Code-2569_V.1)    | Grid Code & Rule Solar 2569+ | —           |—  |
+| ⭐⭐    | [**Solar Rooftop Guideline Thailand**](https://github.com/itipunsnk-max/Guidline_Solar_rooftop_thailand)    |  แนวทางการติดตั้ง Solar Rooftop         | — |
 | 🟡     | [**Solar Cable / Wiring / Raceway**](https://github.com/itipunsnk-max/Solar-CABLE-Wiring-Raceway-V.1) 🔐    | Cable sizing, Voltage Drop, Raceway / Wireway | —  |
 | 🔴     | [**Electrical Standard EIT 2564 V.2**](https://github.com/itipunsnk-max/Electrical_Standard_EIT-2564V.2) 🔐 | Knowledge base มาตรฐานงานไฟฟ้า                | — |
 | 🟠     | [**Power BI Saving Project**](https://github.com/itipunsnk-max/POWER-BI_Saving_Project)                     | Dashboard และแนวทางรายงาน Saving Project      | [🌐 Live](https://power-bi-saving-project.vercel.app/)|
@@ -62,8 +62,8 @@
 
 | Status | Repository                                                                                               | รายละเอียด                                                                                                                        |
 | ------ | -------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| ⭐     | [0.Grid Code 2569 For Solar PV ...](https://github.com/itipunsnk-max/PEA-Grid-Code-2569_V.1)    | Grid Code 2569 (10-9-69)
-| ⭐     | [1.Guidline_Solar_rooftop_thailand](https://github.com/itipunsnk-max/Guidline_Solar_rooftop_thailand)    | แนวทางการตรวจรับ / ติดตั้ง Solar Rooftop ในประเทศไทย                                                                              |
+| ⭐⭐     | [0.Grid Code 2569 For Solar PV ...](https://github.com/itipunsnk-max/PEA-Grid-Code-2569_V.1)    | Grid Code 2569 (10-9-69)
+| ⭐⭐     | [1.Guidline_Solar_rooftop_thailand](https://github.com/itipunsnk-max/Guidline_Solar_rooftop_thailand)    | แนวทางการตรวจรับ / ติดตั้ง Solar Rooftop ในประเทศไทย                                                                              |
 | 🟢     | [6.Design_PV_Layout_Solar-Rooftop](https://github.com/itipunsnk-max/Design_PV_Layout_Solar-Rooftop) 🔐   | การออกแบบ PV Layout บนหลังคา                                                                                                      |
 | 🟡     | [7.Solar-CABLE-Wiring-Raceway-V.1](https://github.com/itipunsnk-max/Solar-CABLE-Wiring-Raceway-V.1) 🔐   | Cable sizing, Voltage Drop, Raceway / Wireway                                                                                     |
 | 🔴     | [8.Electrical_Standard_EIT-2564V.2](https://github.com/itipunsnk-max/Electrical_Standard_EIT-2564V.2) 🔐 | มาตรฐานงานไฟฟ้า EIT 2564                                                                                                          |
@@ -188,7 +188,7 @@
 | Fork | [fzf](https://github.com/itipunsnk-max/fzf)                                        | Fuzzy Finder สำหรับ Command Line                           |
 | 🔐   | [Insatall_NPM_Node.js](https://github.com/itipunsnk-max/Insatall_NPM_Node.js)      | คู่มือติดตั้ง Node.js แบบ Portable                         |
 | 🟢   | [BOQ-Estimator-V.1](https://github.com/itipunsnk-max/BOQ-Estimator-V.1) 🔐         | Application / Specification สำหรับประเมินราคาเบื้องต้น     |
-| 🟢🟢   | [customer_lookup_appV2](https://github.com/itipunsnk-max/customer_lookup_appV2) 🔐 | App สำหรับ Filter ลูกค้า PTTOR และ Asset CAMS / Streamlit / 1.3.Streamlit for Map V.3 (CODEX-Cloud)   |
+| ⭐⭐   | [customer_lookup_appV2](https://github.com/itipunsnk-max/customer_lookup_appV2) 🔐 | App สำหรับ Filter ลูกค้า PTTOR และ Asset CAMS / Streamlit / 1.3.Streamlit for Map V.3 (CODEX-Cloud)   |
 | Fork  | [diagram-design](https://github.com/cathrynlavery/diagram-design)  | Diagram Design — Agent Skill แบบ Open Source สำหรับ Claude Code, Codex  |
 | Fork | [Machine Learning in Python](https://github.com/itipunsnk-max/Statistics-and-Machine-Learning-in-Python)| แบบฝึกหัด - ลงมือ Statistics and Machine Learning in Python |
 | Fork-OCR | [Machine Learning in Python](https://github.com/itipunsnk-max/markitdown)| markitdown - OCR แปลงเป็น .md - ครื่องมือฟรีจาก Microsoft ที่แปลงไฟล์ให้เป็น Markdown  [🌐 FB](https://www.facebook.com/photo/?fbid=122121092451427468&set=a.122106683529427468)|
