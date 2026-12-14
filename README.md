@@ -119,8 +119,8 @@
 | Status | Repository                                                                                            | รายละเอียด                                                                     |
 | ------ | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
 | 🟢     | [AutoCad_MCP](https://github.com/itipunsnk-max/AutoCad_MCP) 🔐 | AutoCad_MCP |
-| ⭐⭐    | [Layout-to-AutoCAD](https://github.com/itipunsnk-max/4.Layout-to-AutoCAD) 🔐 | Layout-to-AutoCAD |
-| 🟢🟢    | [AutoCAD-Elec-Lib_and_Manual](https://github.com/itipunsnk-max/6.AutoCAD-Elec-Lib_and_Manual) 🔐 | AutoCAD-Elec-Lib_and_Manual |
+| ⭐⭐    | [4.Layout-to-AutoCAD](https://github.com/itipunsnk-max/4.Layout-to-AutoCAD) 🔐 | Layout-to-AutoCAD |
+| 🟢🟢    | [6.AutoCAD-Elec-Lib_and_Manual](https://github.com/itipunsnk-max/6.AutoCAD-Elec-Lib_and_Manual) 🔐 | AutoCAD-Elec-Lib_and_Manual |
 ---
 
 
