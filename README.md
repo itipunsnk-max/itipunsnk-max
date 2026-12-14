@@ -84,8 +84,7 @@
 | 🚧     | [3.2.MCP_POWER-BI_Saving_Project (**2.1**)](https://github.com/itipunsnk-max/3.2.MCP_POWER-BI_Saving_Project)   | MCP for POWER BI
 | 🟢🟢     | [2.3.Power-BI-MR(**3.5**)](https://github.com/itipunsnk-max/3.5.Power-BI-MR)   | 2.3.Power-BI-MR
 | 🔴🔴 | [2.4.Power-BI-Cost-Saving](https://github.com/itipunsnk-max/2.4.Power-BI-Cost-Saving)   | 2.4.Power-BI-Cost-Saving --> Working/Cleansing
-
-| 🚧     | **[22.POWER-BI_CAPEX_Project (**อยู่ระหว่างดำเนินการ**)](https://github.com/itipunsnk-max/22.POWER-BI_CAPEX_Project)**   | 22.POWER-BI_CAPEX_Project
+| 🚧⭐⭐    | **[22.POWER-BI_CAPEX_Project (**อยู่ระหว่างดำเนินการ**)](https://github.com/itipunsnk-max/22.POWER-BI_CAPEX_Project)**   | 22.POWER-BI_CAPEX_Project
 --------------------
 ## 📊 AUTOMATION
 | Status | Project                                                                                   | รายละเอียด                                                                                     |
