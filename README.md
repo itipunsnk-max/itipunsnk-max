@@ -41,7 +41,7 @@
 | ⭐⭐    | [0.Grid Code 2569 For Solar PV ...](https://github.com/itipunsnk-max/PEA-Grid-Code-2569_V.1)    | Grid Code & Rule Solar 2569+ | —           |—  |
 | ⭐⭐    | [**Solar Rooftop Guideline Thailand**](https://github.com/itipunsnk-max/Guidline_Solar_rooftop_thailand)    |  แนวทางการติดตั้ง Solar Rooftop         | — |
 | ⭐    | [*ออกแบบระบบล่อฟ้า Solar PV*](https://github.com/itipunsnk-max/1.2.Desing-Lightning-Protection-Solar)    |  Calculation และ มาตรฐาน การออกแบบ Lightning Protection  | [🌐 Live](https://solar-lightning-protection.vercel.app/) |
-| ⭐⭐     | [7.Electrical_App-V.2](https://github.com/itipunsnk-max/Electrical_App-V.2)    | Electrical_App-V.2
+| ⭐⭐     | [7.Electrical_App-V.2](https://github.com/itipunsnk-max/Electrical_App-V.2)    | Electrical_App-V.2 🔐 | —  |
 | 🟡     | [**Solar Cable / Wiring / Raceway**](https://github.com/itipunsnk-max/Solar-CABLE-Wiring-Raceway-V.1) 🔐    | Cable sizing, Voltage Drop, Raceway / Wireway | —  |
 | 🔴     | [**Electrical Standard EIT 2564 V.2**](https://github.com/itipunsnk-max/Electrical_Standard_EIT-2564V.2) 🔐 | Knowledge base มาตรฐานงานไฟฟ้า                | — |
 | 🟠     | [**Power BI Saving Project**](https://github.com/itipunsnk-max/POWER-BI_Saving_Project)                     | Dashboard และแนวทางรายงาน Saving Project      | [🌐 Live](https://power-bi-saving-project.vercel.app/)|
@@ -73,8 +73,8 @@
 | 🟢     | [10.Pump-Water-Cleaning](https://github.com/itipunsnk-max/10.--Pump-Water-Cleaning)                      | แนวทางออกแบบ Pump Water Cleaning สำหรับ Solar Rooftop • [🌐 Live](https://10-pump-water-cleaning-ceqwqrvjg-itthiphan.vercel.app/) |
 | 🔴     | [XXX-Electrical_Standard_EIT-2564](https://github.com/itipunsnk-max/Electrical_Standard_EIT-2564) 🔐     | Repository สำหรับอ้างอิงมาตรฐานงานไฟฟ้า 
 | 🟢     | [12.Streamlit-Inverter-AC--Transformer](https://github.com/itipunsnk-max/12.Streamlit-Inverter-AC--Transformer) | Streamlit-Inverter-AC--Transformer • [🌐 Live](https://inverter-ac-cable-to-transformer.streamlit.app/)|
-| 🔐🚧   | [Tor-boq-intelligence](https://github.com/itipunsnk-max/tor-boq-intelligence) 🔐 | Tor-boq-intelligence
-| ⭐⭐     | [7.Electrical_App-V.2](https://github.com/itipunsnk-max/Electrical_App-V.2)    | Electrical_App-V.2
+| 🔐🚧   | [Tor-boq-intelligence](https://github.com/itipunsnk-max/tor-boq-intelligence) 🔐 | Tor-boq-intelligence|
+| ⭐⭐     | [7.Electrical_App-V.2](https://github.com/itipunsnk-max/Electrical_App-V.2)    | Electrical_App-V.2 🔐|
 ---
 
 ## 📊 Power BI & Analytics
