@@ -91,11 +91,11 @@
 ## 📊 AUTOMATION
 | Status | Project                                                                                   | รายละเอียด                                                                                     |
 | ------ | ----------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
-| 🟢🟢🟢(ใหม่)Update (18-10-69)(รวม SAP GUI)  | [3.SAP_MR_AUTOMATION-1](https://github.com/itipunsnk-max/3.SAP_MR_AUTOMATION-1)   | SAP_MR_AUTOMATION - Version 1
+| 🟢🟢🟢(Scrap ใหม่)Update (18-10-69)(รวม SAP GUI)  | [3.SAP_MR_AUTOMATION-1](https://github.com/itipunsnk-max/3.SAP_MR_AUTOMATION-1)   | SAP_MR_AUTOMATION - Version 1
 | 🔴  (ต้นแบบ 3.4) ทำ Service Tracking | [3.3.CleansingData-Category_Gen.2](https://github.com/itipunsnk-max/3.3.CleansingData-Category_Gen.2)   | CleansingData-Category_Gen.2 for input Data
 | 🟢 (ห้ามลบ Portable)    | [3.4.Prepare-before-Cleaning.V.1-ALL-](https://github.com/itipunsnk-max/Prepare-before-Cleaning.V.1-ALL-)   | Prepare-before-Cleaning.V.1-ALL-
-| 🟢🟢(เก่า) | [8.3.Sap-gui-sharepoint-automation](https://github.com/itipunsnk-max/8.3.Sap-gui-sharepoint-automation)🔐| Automation ระหว่าง SAP GUI และ SharePoint      
-| 🟢🟢(เก่า) | [3.52.MR-Script (**Phython Excel**)](https://github.com/itipunsnk-max/3.52.MR-Script)   | 3.52.MR-Script
+| 🟢🟢(Scrap เก่า) | [8.3.Sap-gui-sharepoint-automation](https://github.com/itipunsnk-max/8.3.Sap-gui-sharepoint-automation)🔐| Automation ระหว่าง SAP GUI และ SharePoint      
+| 🟢🟢(Scrap เก่า) | [3.52.MR-Script (**Phython Excel**)](https://github.com/itipunsnk-max/3.52.MR-Script)   | 3.52.MR-Script
 | 🟠     | [16.Service_Tracking_DashboardV.1](https://github.com/itipunsnk-max/Service_Tracking_DashboardV.1) 🔐 | Dashboard สำหรับติดตามงาน Service
 
 ---
