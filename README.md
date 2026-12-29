@@ -88,6 +88,9 @@
 | 🟢🟢 | [2.4.Power-BI-Cost-Saving](https://github.com/itipunsnk-max/2.4.Power-BI-Cost-Saving)   | 2.4.Power-BI-Cost-Saving --> Working/Cleansing
 | 🚧   | [22.POWER-BI_CAPEX_Project (**ต้นแบบ รอง->หลัก**)](https://github.com/itipunsnk-max/22.POWER-BI_CAPEX_Project)   | 22.POWER-BI_CAPEX_Project
 | ⭐⭐    | **[23.POWER-BI_CAPEX_Project_V2 (**อยู่ระหว่างดำเนินการ**)](https://github.com/itipunsnk-max/23.POWER-BI_CAPEX_Project_V2)**   | 23.POWER-BI_CAPEX_Project_V2
+| ⭐    | **[24.POWER-BI_CAPEX_Project_V3 (**อยู่ระหว่างดำเนินการ**)](https://github.com/itipunsnk-max/24.POWER-BI_CAPEX_Project_V3)**   | 24.POWER-BI_CAPEX_Project_V3
+
+Repository: https://github.com/itipunsnk-max/24.POWER-BI_CAPEX_Project_V3
 --------------------
 ## 📊 AUTOMATION
 | Status | Project                                                                                   | รายละเอียด                                                                                     |
