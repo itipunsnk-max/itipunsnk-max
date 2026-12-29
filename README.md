@@ -55,6 +55,8 @@
 | Fork | [diagram-design](https://github.com/cathrynlavery/diagram-design)  | Diagram Design — Agent Skill  | — 
 | 🔴| [แก้ Onedrive](https://github.com/itipunsnk-max/Fix-OneDrive-Pasue_FreeSpace_-_Download)  | Fix-OneDrive-Pasue_FreeSpace_-_Downloa  | — 
 | 🟢🟢   | [Customer_lookup_appV2 (Streamlit)](https://github.com/itipunsnk-max/customer_lookup_appV2) 🔐 | 1.3.Streamlit for Map V.3 (CODEX-Cloud)   | — 
+| ⭐⭐   | [25.Engineering-Agent-Lab](https://github.com/itipunsnk-max/25.Engineering-Agent-Lab) 🔐 | 25.Engineering-Agent-Lab   | — 
+
 
 > 🔐 = Private repository
 
