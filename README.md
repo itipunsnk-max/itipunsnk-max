@@ -90,7 +90,6 @@
 | ⭐⭐    | **[23.POWER-BI_CAPEX_Project_V2 (**อยู่ระหว่างดำเนินการ**)](https://github.com/itipunsnk-max/23.POWER-BI_CAPEX_Project_V2)**   | 23.POWER-BI_CAPEX_Project_V2
 | ⭐    | **[24.POWER-BI_CAPEX_Project_V3 (**อยู่ระหว่างดำเนินการ**)](https://github.com/itipunsnk-max/24.POWER-BI_CAPEX_Project_V3)**   | 24.POWER-BI_CAPEX_Project_V3
 
-Repository: https://github.com/itipunsnk-max/24.POWER-BI_CAPEX_Project_V3
 --------------------
 ## 📊 AUTOMATION
 | Status | Project                                                                                   | รายละเอียด                                                                                     |
