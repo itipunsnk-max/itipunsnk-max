@@ -51,7 +51,7 @@
 | 🟢🟢     | [3.4.Prepare-before-Cleaning.V.1-ALL-](https://github.com/itipunsnk-max/Prepare-before-Cleaning.V.1-ALL-)   | Prepare-before-Cleaning.V.1-ALL-             | —  
 | 🟢🟢     | [3.5.Power-BI-MR](https://github.com/itipunsnk-max/3.5.Power-BI-MR)   | P3.5.Power-BI-MR | —  
 | 🟢🟢🟢     | [2.4.Power-BI-Cost-Saving](https://github.com/itipunsnk-max/2.4.Power-BI-Cost-Saving)   | 2.4.Power-BI-Cost-Saving [Main] | —  
-| 🟢   | [17.Map-Optimozation-Application](https://github.com/itipunsnk-max/17.Map-Optimozation-Application) 🔐 | Map-Optimozation-Application • [🌐 Live](https://map-optimozation-application.streamlit.app/) | [🌐 Live](https://17-map-optimozation-application-3m3wlv7ee-itthiphan.vercel.app/)  
+| 🟢   | [17.Map-Optimozation-Application](https://github.com/itipunsnk-max/17.Map-Optimozation-Application) 🔐 | Map-Optimozation-Application • [🌐 Live](https://map-optimozation-application.streamlit.app/) | [🌐 Live](https://17-map-optimozation-application-seven.vercel.app/)  
 | Fork | [diagram-design](https://github.com/cathrynlavery/diagram-design)  | Diagram Design — Agent Skill  | — 
 | 🔴| [แก้ Onedrive](https://github.com/itipunsnk-max/Fix-OneDrive-Pasue_FreeSpace_-_Download)  | Fix-OneDrive-Pasue_FreeSpace_-_Downloa  | — 
 | 🟢🟢   | [Customer_lookup_appV2 (Streamlit)](https://github.com/itipunsnk-max/customer_lookup_appV2) 🔐 | 1.3.Streamlit for Map V.3 (CODEX-Cloud)   | — 
