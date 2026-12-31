@@ -36,8 +36,8 @@
 
 | Status | Project                                                                                                     | Description                                   | Demo                                                           |
 | ------ | ----------------------------------------------------------------------------------------------------------- | --------------------------------------------- | -------------------------------------------------------------- |
-| 🟢 Fork     | [skills---Update-Skills](https://github.com/itipunsnk-max/skills---Update-Skills) |  —         | —           |
-| 🟢      | [MCP List & Node JS in Workspace]|  —         |[🌐 Live](https://nodejs-codex-mcp-th-handbook.vercel.app/)  |
+| 🟢 Fork  | [skills---Update-Skills](https://github.com/itipunsnk-max/skills---Update-Skills) |  —         | —           |
+| 🟢 ในเครื่อง  | [MCP List & Node JS in Workspace]|  —         |[🌐 Live](https://nodejs-codex-mcp-th-handbook.vercel.app/)  |
 | 🟢     | [agent-browser-th-guide](https://github.com/itipunsnk-max/agent-browser-th-guide) |  —         | —           |—  |
 | ⭐⭐    | [0.Grid Code 2569 For Solar PV ...](https://github.com/itipunsnk-max/PEA-Grid-Code-2569_V.1)    | Grid Code & Rule Solar 2569+ | —           |—  |
 | ⭐⭐    | [**Solar Rooftop Guideline Thailand**](https://github.com/itipunsnk-max/Guidline_Solar_rooftop_thailand)    |  แนวทางการติดตั้ง Solar Rooftop         | — |
